@@ -1,5 +1,5 @@
 
-FROM library/alpine:3.24
+FROM library/alpine:3.25
 
 # Renovate managed Alpine APK dependencies
 
